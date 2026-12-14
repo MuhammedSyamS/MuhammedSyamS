@@ -4,7 +4,7 @@
 
 Creative full-stack developer crafting modern web experiences, business tools, and intelligent digital products.
 
-I enjoy turning ideas into real, user-friendly digital experiences — from polished interfaces to robust backend systems and practical automation solutions.
+I enjoy turning ideas into real, user-friendly digital experiences  from polished interfaces to robust backend systems and practical automation solutions.
 
 - 🔭 **Building:** Scalable web applications, SaaS products, e-commerce platforms, and business solutions.
 - 🌱 **Core Stack:** JavaScript, TypeScript, React.js, Next.js, Astro, Node.js, Express.js, MongoDB.
@@ -122,34 +122,7 @@ A business-focused application designed to simplify invoice generation, billing 
 
 ---
 
-## 📊 GitHub Statistics
 
-### Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/39D353/MuhammedSyamS" alt="GitHub contribution activity graph for MuhammedSyamS" width="100%">
-</p>
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuhammedSyamS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=006D32&ring_color=26A641" alt="GitHub statistics for MuhammedSyamS" width="100%">
-</p>
-
-### Most-Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammedSyamS&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9" alt="Most-used programming languages for MuhammedSyamS" width="100%">
-</p>
-
-### Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MuhammedSyamS&theme=dark&hide_border=true&background=0D1117&ring=26A641&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=39D353&sideNums=39D353&dates=8B949E" alt="GitHub contribution streak for MuhammedSyamS" width="100%">
-</p>
-
-
----
 
 ## 🤝 Let's Connect
 
