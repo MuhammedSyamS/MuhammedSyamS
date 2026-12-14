@@ -124,8 +124,29 @@ A business-focused application designed to simplify invoice generation, billing 
 
 ## 📊 GitHub Statistics
 
+### Contribution Activity
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammedSyamS&bg_color=0D1117&color=39D353&line=26A641&point=006D32&area_color=0E4429&area=true&hide_border=true" alt="GitHub contribution activity graph for MuhammedSyamS" width="100%">
+</p>
 
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MuhammedSyamS&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=006D32&ring_color=26A641" alt="GitHub statistics for MuhammedSyamS" width="100%">
+</p>
+
+### Most-Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammedSyamS&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9" alt="Most-used programming languages for MuhammedSyamS" width="100%">
+</p>
+
+### Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MuhammedSyamS&theme=dark&hide_border=true&background=0D1117&ring=26A641&fire=39D353&currStreakLabel=39D353&sideLabels=39D353&currStreakNum=39D353&sideNums=39D353&dates=8B949E" alt="GitHub contribution streak for MuhammedSyamS" width="100%">
+</p>
 
 
 ---
