@@ -127,7 +127,7 @@ A business-focused application designed to simplify invoice generation, billing 
 ### Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammedSyamS&bg_color=0D1117&color=39D353&line=26A641&point=006D32&area_color=0E4429&area=true&hide_border=true" alt="GitHub contribution activity graph for MuhammedSyamS" width="100%">
+  <img src="https://github-contributions-api.deno.dev/MuhammedSyamS.svg?palette=github-dark" alt="GitHub contribution activity graph for MuhammedSyamS" width="100%">
 </p>
 
 ### GitHub Stats
